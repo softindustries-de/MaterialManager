@@ -3,7 +3,7 @@
 Materialien, Hersteller, Lieferanten und Stücklisten an einem Ort – für Werkstätten, Entwickler und
 technische Teams, die ihr Material strukturiert verwalten wollen, ohne Server und ohne Lizenzkosten.
 
-[Readme English](readmeEN.md) · [Download (Releases)](https://github.com/FCUnlimited/MaterialManager/releases/latest)
+[Readme English](readmeEN.md) · [Download (Releases)](https://github.com/softindustries-de/MaterialManager/releases/latest)
 
 ![Material mit Übersicht](images/material.png)
 
@@ -71,7 +71,7 @@ Die App läuft auch auf Android: eine Seite pro Spalte, wischen zum Wechseln.
 
 ## Installation
 
-- **Windows**: In den [Releases](https://github.com/FCUnlimited/MaterialManager/releases/latest) die
+- **Windows**: In den [Releases](https://github.com/softindustries-de/MaterialManager/releases/latest) die
   `MaterialManager_<version>_x64-setup.exe` herunterladen und starten. Die App sucht selbst nach Updates.
 - **Android**: APK auf Anfrage.
 

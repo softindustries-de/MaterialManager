@@ -3,7 +3,7 @@
 Materials, manufacturers, suppliers and bills of materials in one place – for workshops, developers and
 technical teams who want to manage their material in a structured way, without a server and without licence fees.
 
-[Readme Deutsch](README.md) · [Download (Releases)](https://github.com/FCUnlimited/MaterialManager/releases/latest)
+[Readme Deutsch](README.md) · [Download (Releases)](https://github.com/softindustries-de/MaterialManager/releases/latest)
 
 The app itself is in German.
 
@@ -74,7 +74,7 @@ The app also runs on Android: one page per column, swipe to switch.
 ## Installation
 
 - **Windows**: download `MaterialManager_<version>_x64-setup.exe` from the
-  [releases](https://github.com/FCUnlimited/MaterialManager/releases/latest) and run it. The app checks for updates itself.
+  [releases](https://github.com/softindustries-de/MaterialManager/releases/latest) and run it. The app checks for updates itself.
 - **Android**: APK on request.
 
 On the first start, enter the sync folder and your name (for the basket) under **Einstellungen**, optionally the
